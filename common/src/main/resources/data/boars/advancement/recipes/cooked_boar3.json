@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "boars:cooked_boar"
+        "recipes": "boars:cooked_boar"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

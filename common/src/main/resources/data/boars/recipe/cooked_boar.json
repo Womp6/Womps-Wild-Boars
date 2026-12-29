@@ -4,5 +4,6 @@
     "result": {
       "id": "boars:cooked_boar"
     },
+    "cookingtime": 200,
     "experience": 0.35
   }
