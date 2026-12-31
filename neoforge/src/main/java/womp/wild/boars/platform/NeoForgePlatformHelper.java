@@ -5,7 +5,7 @@ import womp.wild.boars.platform.services.IPlatformHelper;
 
 import java.util.function.Supplier;
 
-import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
@@ -39,7 +39,7 @@ public class NeoForgePlatformHelper implements IPlatformHelper {
 
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.createItems(BoarsCommon.MOD_ID);
     public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.createEntities(BoarsCommon.MOD_ID);
-    public static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(BuiltInRegistries.SOUND_EVENT, BoarsCommon.MOD_ID);
+    public static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(Registries.SOUND_EVENT, BoarsCommon.MOD_ID);
 
     @Override
     public Supplier<Item> registerItem(String name, Supplier<Item> item) {

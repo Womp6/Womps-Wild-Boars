@@ -21,7 +21,7 @@ public class BoarItems {
     }
 
     public static Supplier<Item> spawnEgg(String name, Supplier<? extends EntityType<?>> type) {
-        return Services.PLATFORM.registerItem(name + "_spawn_egg", () -> new SpawnEggItem(new Item.Properties().spawnEgg(type.get()).setId(BoarsCommon.createKey(name + "_spawn_egg", Registries.ITEM))));
+        return Services.PLATFORM.registerItem(name + "_spawn_egg", () -> new SpawnEggItem(new Item.Properties().spawns(type.get()).setId(BoarsCommon.createKey(name + "_spawn_egg", Registries.ITEM))));
     }
 
     public static Supplier<Item> register(String name, Item.Properties properties) {

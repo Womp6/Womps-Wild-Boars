@@ -11,7 +11,7 @@ repositories {
     maven fg.forgeMaven
     maven fg.minecraftLibsMaven
 
-    maven { url "https://repo.spongepowered.org/maven" }
+    maven { url = "https://repo.spongepowered.org/maven" }
 
     mavenCentral()
     mavenLocal()
@@ -42,10 +42,7 @@ minecraft {
     // This location is hardcoded in Forge and can not be changed.
     // https://github.com/MinecraftForge/MinecraftForge/blob/be1698bb1554f9c8fa2f58e32b9ab70bc4385e60/fmlloader/src/main/java/net/minecraftforge/fml/loading/moddiscovery/ModFile.java#L123
     // Forge still uses SRG names during compile time, so we cannot use the common AT's
-    def at = file('src/main/resources/META-INF/accesstransformer.cfg')
-    if (at.exists()) {
-        accessTransformer = at
-    }
+    useDefaultAccessTransformer()
 
     runs {
         configureEach {
@@ -75,7 +72,7 @@ sourceSets.main.resources.srcDir 'src/generated/resources'
 
 dependencies {
     implementation minecraft.dependency("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
-    annotationProcessor 'net.minecraftforge:eventbus-validator:7.0-beta.10'
+    annotationProcessor('net.minecraftforge:eventbus-validator:7.0-beta.10')
 }
 
 sourceSets.each {

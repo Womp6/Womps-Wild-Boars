@@ -1,5 +1,6 @@
 package womp.wild.boars;
 
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
@@ -22,7 +23,7 @@ public class BoarsForgeClient {
     }
 
     @SubscribeEvent
-    public static void onClientSetup(FMLClientSetupEvent event) {
-        EntityRenderers.register(BoarEntities.WILD_BOAR.get(), BoarRenderer::new);
+    public static void registerClient(FMLClientSetupEvent event) {
+        EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, BoarEntities.WILD_BOAR.get(), BoarRenderer::new);
     }
 }
